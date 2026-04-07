@@ -14,7 +14,7 @@ public class Calculadora {
         }
     }
 
-    // Método principal para testar
+    // Comentário antes do método main
     public static void main(String[] args) {
         Calculadora calc = new Calculadora();
 
